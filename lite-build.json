@@ -1,8 +1,8 @@
 {
-  "version": "1.21.2",
-  "commit": "933bc18",
+  "version": "1.22.1",
+  "commit": "c843a4a",
   "target": "static",
-  "buildId": "1.21.2-933bc18-toexqt",
+  "buildId": "1.22.1-c843a4a-tp8lnj",
   "basePath": "",
   "locales": [
     "ar",
@@ -31,6 +31,7 @@
     "ro",
     "ru",
     "sk",
+    "sv",
     "th",
     "tr",
     "uk",
@@ -38,5 +39,5 @@
     "zh",
     "zh-TW"
   ],
-  "builtAt": "2026-11-12T23:41:41.974Z"
+  "builtAt": "2026-11-29T00:08:04.211Z"
 }

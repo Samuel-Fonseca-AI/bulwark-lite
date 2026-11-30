@@ -1,11 +1,11 @@
-# Bulwark Lite 1.21.2 (933bc18)
+# Bulwark Lite 1.22.1 (c843a4a)
 
 A static build of Bulwark Webmail: the same mail, calendar, contacts and files
 client, without the Node.js server. Upload this folder to any static host and
 point it at your Stalwart (or other JMAP) server.
 
 Built for mount path: / (site root)
-Locales included: ar, ca, cs, da, de, el, en, es, et, fa, fr, he, hu, it, ja, ko, lv, mn, nb, nl, nn, pl, pt, ro, ru, sk, th, tr, uk, vi, zh, zh-TW
+Locales included: ar, ca, cs, da, de, el, en, es, et, fa, fr, he, hu, it, ja, ko, lv, mn, nb, nl, nn, pl, pt, ro, ru, sk, sv, th, tr, uk, vi, zh, zh-TW
 
 ## Three steps
 

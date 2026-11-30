@@ -1,7 +1,7 @@
 {
   "product": "bulwark-webmail",
   "appName": "Bulwark Webmail",
-  "version": "1.21.2",
+  "version": "1.22.1",
   "connectorPath": "/connector",
   "targets": [
     "app",
